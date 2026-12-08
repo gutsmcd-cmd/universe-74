@@ -62,7 +62,7 @@ const APPS = [
     en: ['Make It Clear', 'Paste or photograph hard text (forms, letters, notices) and a free online AI rewrites it in plain words. Needs internet.'],
     ja: ['わかりやすく', '難しい文章（書類・手紙・お知らせ）を貼りつけるか写真をとると、無料のオンラインAIがやさしい言葉に言いかえます。インターネットが必要です。'] },
 ]
-let lang = localStorage.getItem('u74-lang') || (navigator.language.startsWith('ja') ? 'ja' : 'en')
+let lang = localStorage.getItem('u74-lang') || 'en'
 let room = location.hash.slice(1) || 'foyer'
 const NS = 'http://www.w3.org/2000/svg'
 
